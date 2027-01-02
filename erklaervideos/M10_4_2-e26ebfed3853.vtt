@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:07.033 --> 00:00:09.361
+Symmetrie und Verhalten im Unendlichen
+
+00:00:10.333 --> 00:00:14.121
+Wie verhält sich ein Graph ganz weit außen? Wir
+
+00:00:14.121 --> 00:00:17.668
+setzen in x⁴ − 5x² immer größere Zahlen ein.
+
+00:00:18.000 --> 00:00:23.527
+Bei 1 ist x⁴ noch kleiner. Bei 100 sind es 100 000 000 gegen 50 000.
+
+00:00:23.867 --> 00:00:27.349
+Weit außen zählt also nur noch der Summand mit der höchsten Potenz.
+
+00:00:28.267 --> 00:00:31.756
+Ist die höchste Hochzahl gerade, gehen beide Enden in dieselbe
+
+00:00:31.756 --> 00:00:34.738
+Richtung: nach oben, oder bei einem Minus nach unten.
+
+00:00:35.067 --> 00:00:37.779
+Ist sie ungerade, gehen die Enden in verschiedene
+
+00:00:37.779 --> 00:00:40.602
+Richtungen. Bei einem Minus ist es genau umgekehrt.
+
+00:00:41.533 --> 00:00:45.617
+So schreibt man das auf. Hier entscheidet −2x³.
+
+00:00:45.967 --> 00:00:52.982
+Für x → +∞ geht f(x) → −∞. Und auf der anderen Seite ist es umgekehrt.
+
+00:00:53.900 --> 00:00:57.605
+Jetzt zur Symmetrie. Ist ein Graph symmetrisch zur y-Achse,
+
+00:00:57.605 --> 00:01:00.745
+gehören zu x und −x dieselben Werte: f(−x) = f(x).
+
+00:01:01.067 --> 00:01:03.274
+Ist er symmetrisch zum Ursprung, haben die Werte
+
+00:01:03.274 --> 00:01:05.252
+nur verschiedene Vorzeichen: f(−x) = −f(x).
+
+00:01:06.200 --> 00:01:10.526
+Am Term erkennst du das sofort. Kommen nur gerade Hochzahlen vor, ist
+
+00:01:10.526 --> 00:01:14.853
+der Graph symmetrisch zur y-Achse. Eine Zahl ohne x zählt als gerade.
+
+00:01:15.200 --> 00:01:21.577
+Nur ungerade Hochzahlen bedeuten Symmetrie zum Ursprung. Ein einfaches x ist x¹.
+
+00:01:21.900 --> 00:01:25.335
+Und wenn beides vorkommt, gibt es keine dieser beiden Symmetrien.
+
+00:01:26.267 --> 00:01:30.741
+Ein Beweis geht mit Einsetzen. Wir setzen überall −x für x ein.
+
+00:01:31.067 --> 00:01:33.931
+Ungerade Hochzahlen lassen das Minus stehen. Wir
+
+00:01:33.931 --> 00:01:37.154
+klammern es aus, und in der Klammer steht wieder f(x).
+
+00:01:38.100 --> 00:01:41.305
+Jetzt du: Wie ist dieser Graph symmetrisch, und
+
+00:01:41.305 --> 00:01:44.714
+wohin gehen seine Enden? Halte das Video dafür an.
+
+00:01:50.533 --> 00:01:54.828
+Alle Hochzahlen sind gerade, also ist er symmetrisch zur
+
+00:01:54.828 --> 00:01:59.507
+y-Achse. Entscheidend ist −2x⁴. Beide Enden gehen nach unten.
+
+00:02:00.433 --> 00:02:03.865
+Merke: Die höchste Potenz entscheidet, wohin die Enden gehen.
+
+00:02:04.200 --> 00:02:08.393
+Und ob die Hochzahlen gerade oder ungerade sind, verrät dir die Symmetrie.
+
+00:02:09.767 --> 00:02:14.858
+Jetzt bist du dran. Aufgaben dazu findest du in Blattwerk unter M10-4.2.

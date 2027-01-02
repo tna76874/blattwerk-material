@@ -1,0 +1,173 @@
+[
+ {
+  "n": "M10-1.1",
+  "d": "M10_1_1",
+  "t": "Zehnerpotenzen",
+  "k": "Sehr große und sehr kleine Zahlen kurz schreiben",
+  "c": "J4KEJ",
+  "s": 117,
+  "h": "5cbae45b8921"
+ },
+ {
+  "n": "M10-1.2",
+  "d": "M10_1_2",
+  "t": "Potenzgesetze",
+  "k": "Warum man Hochzahlen addiert, und wann nicht",
+  "c": "4MPE3",
+  "s": 105,
+  "h": "6fce9c2316b5"
+ },
+ {
+  "n": "M10-1.3",
+  "d": "M10_1_3",
+  "t": "Wurzeln als Potenzen",
+  "k": "Was ein Bruch als Hochzahl bedeutet",
+  "c": "W3NXA",
+  "s": 102,
+  "h": "2e4724b2071c"
+ },
+ {
+  "n": "M10-1.4",
+  "d": "M10_1_4",
+  "t": "Potenz- und Wurzelgleichungen",
+  "k": "Alle Lösungen finden und falsche aussortieren",
+  "c": "P4H74",
+  "s": 102,
+  "h": "b0c158e8c619"
+ },
+ {
+  "n": "M10-2.1",
+  "d": "M10_2_1",
+  "t": "Prisma und Zylinder",
+  "k": "Volumen und Oberfläche berechnen",
+  "c": "9N4EH",
+  "s": 97,
+  "h": "c17ac448d06a"
+ },
+ {
+  "n": "M10-2.2",
+  "d": "M10_2_2",
+  "t": "Pyramide und Kegel",
+  "k": "Spitze Körper: ein Drittel und die schräge Höhe",
+  "c": "DWT79",
+  "s": 107,
+  "h": "5b5eb8fd110c"
+ },
+ {
+  "n": "M10-2.3",
+  "d": "M10_2_3",
+  "t": "Kugel und zusammengesetzte Körper",
+  "k": "Kugelformeln anwenden und Körper zerlegen",
+  "c": "9N7EX",
+  "s": 112,
+  "h": "e28126ccfaf9"
+ },
+ {
+  "n": "M10-3.1",
+  "d": "M10_3_1",
+  "t": "Potenzfunktionen und ihre Graphen",
+  "k": "Was die Hochzahl über den Graphen verrät",
+  "c": "DT7KW",
+  "s": 157,
+  "h": "812f9ae38378"
+ },
+ {
+  "n": "M10-3.2",
+  "d": "M10_3_2",
+  "t": "Exponentialfunktionen: Wachsen mit einem Faktor",
+  "k": "Startwert und Wachstumsfaktor finden und deuten",
+  "c": "M9N9W",
+  "s": 170,
+  "h": "648cbcea52f5"
+ },
+ {
+  "n": "M10-3.3",
+  "d": "M10_3_3",
+  "t": "Logarithmus: Welche Hochzahl fehlt?",
+  "k": "Logarithmen verstehen und Exponentialgleichungen lösen",
+  "c": "7F4AT",
+  "s": 154,
+  "h": "45dc6eeade23"
+ },
+ {
+  "n": "M10-4.1",
+  "d": "M10_4_1",
+  "t": "Graphen verschieben, strecken, spiegeln",
+  "k": "Was a, c und d im Term mit dem Graphen machen",
+  "c": "HNA3F",
+  "s": 115,
+  "h": "dc7d130b1c07"
+ },
+ {
+  "n": "M10-4.2",
+  "d": "M10_4_2",
+  "t": "Symmetrie und Verhalten im Unendlichen",
+  "k": "Am Term erkennen, wie der Graph aussieht",
+  "c": "EW979",
+  "s": 136,
+  "h": "e26ebfed3853"
+ },
+ {
+  "n": "M10-4.3",
+  "d": "M10_4_3",
+  "t": "Nullstellen finden",
+  "k": "Nullprodukt, Ausklammern und Substitution",
+  "c": "E9KKA",
+  "s": 135,
+  "h": "ab160155ef7d"
+ },
+ {
+  "n": "M10-5.1",
+  "d": "M10_5_1",
+  "t": "Bogenmaß und Einheitskreis",
+  "k": "Winkel als Bogenlänge, Sinus und Kosinus am Kreis",
+  "c": "J7C7T",
+  "s": 115,
+  "h": "05011bdea3cf"
+ },
+ {
+  "n": "M10-5.2",
+  "d": "M10_5_2",
+  "t": "Sinus- und Kosinusfunktion",
+  "k": "Amplitude, Periode und Verschiebung ablesen",
+  "c": "XK44F",
+  "s": 97,
+  "h": "08cac270ec45"
+ },
+ {
+  "n": "M10-5.3",
+  "d": "M10_5_3",
+  "t": "Periodische Vorgänge",
+  "k": "Riesenrad und Gezeiten mit Sinus beschreiben",
+  "c": "47J7R",
+  "s": 101,
+  "h": "00a0db241bb1"
+ },
+ {
+  "n": "M7-2.1",
+  "d": "M7_2_1",
+  "t": "Gleichungen lösen mit der Waage",
+  "k": "Auf beiden Seiten dasselbe tun, dann die Probe",
+  "c": "K4W7E",
+  "s": 134,
+  "h": "7a7624aa5c8f"
+ },
+ {
+  "n": "M7-2.2",
+  "d": "M7_2_2",
+  "t": "Vom Text zur Gleichung",
+  "k": "Vier Schritte für jede Textaufgabe",
+  "c": "RF7PN",
+  "s": 122,
+  "h": "3eacddc2c36b"
+ },
+ {
+  "n": "M7-2.3",
+  "d": "M7_2_3",
+  "t": "Ungleichungen: Wann dreht sich das Zeichen?",
+  "k": "Lösen, darstellen und mit zwei Zahlen prüfen",
+  "c": "RT4C4",
+  "s": 123,
+  "h": "92435abad3a5"
+ }
+]

@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:07.033 --> 00:00:08.176
+Periodische Vorgänge
+
+00:00:09.167 --> 00:00:11.477
+Ein Riesenrad dreht sich gleichmäßig. Wir
+
+00:00:11.477 --> 00:00:14.126
+schauen auf eine Gondel und notieren ihre Höhe.
+
+00:00:14.467 --> 00:00:18.951
+Es entsteht eine Sinuskurve. Nach 8 Minuten ist die Gondel wieder am Anfang.
+
+00:00:19.900 --> 00:00:23.382
+Jetzt suchen wir die Gleichung. Wir brauchen a, b und d.
+
+00:00:23.700 --> 00:00:28.407
+d ist die Mitte: der Mittelwert aus höchstem und tiefstem Punkt, also 22.
+
+00:00:28.733 --> 00:00:32.443
+a ist die Amplitude, also der halbe Unterschied: 20.
+
+00:00:32.767 --> 00:00:38.451
+Und b bekommst du aus der Periode: 2π geteilt durch 8, gekürzt π/4.
+
+00:00:38.800 --> 00:00:42.205
+Setzt du alles ein, hast du die Höhe zu jedem Zeitpunkt.
+
+00:00:43.133 --> 00:00:48.241
+Wann ist die Gondel 32 m hoch? Am Graphen siehst du: zweimal pro Runde.
+
+00:00:48.567 --> 00:00:52.534
+Wir setzen ein und lösen nach dem Sinus auf. Er muss 0,5 sein.
+
+00:00:52.867 --> 00:01:00.483
+Das passiert bei π/6 und bei 5π/6. Also nach ungefähr 0,7 und 3,3 Minuten.
+
+00:01:01.400 --> 00:01:06.188
+Jetzt du: Ebbe und Flut. Das Wasser steht zwischen 1 m und 5 m hoch, die
+
+00:01:06.188 --> 00:01:10.777
+Periode ist 12 h. Stelle die Gleichung auf. Halte das Video dafür an.
+
+00:01:16.600 --> 00:01:22.748
+Die Mitte ist 3, die Amplitude 2. Und b ist 2π durch 12, also π/6.
+
+00:01:23.667 --> 00:01:26.287
+Merke: d ist die Mitte, a ist der halbe
+
+00:01:26.287 --> 00:01:29.512
+Unterschied zwischen größtem und kleinstem Wert.
+
+00:01:29.833 --> 00:01:32.720
+Und b ist 2π geteilt durch die Periode.
+
+00:01:34.100 --> 00:01:39.191
+Jetzt bist du dran. Aufgaben dazu findest du in Blattwerk unter M10-5.3.

@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:07.033 --> 00:00:09.002
+Potenzfunktionen und ihre Graphen
+
+00:00:10.000 --> 00:00:12.739
+Wir verdoppeln die Seite eines Quadrats. Die Fläche
+
+00:00:12.739 --> 00:00:15.532
+wird nicht doppelt so groß, sondern viermal so groß.
+
+00:00:15.867 --> 00:00:20.200
+Beim Würfel passen sogar acht kleine in den großen. 2³ = 8.
+
+00:00:20.533 --> 00:00:26.660
+Solche Zusammenhänge beschreiben Potenzfunktionen: x², x³, allgemein xⁿ.
+
+00:00:27.600 --> 00:00:34.092
+Schauen wir uns die Graphen an. Zuerst gerade Hochzahlen: x² und gestrichelt x⁴.
+
+00:00:34.433 --> 00:00:38.494
+(−2)² = 4, genau wie 2² = 4. Deshalb ist der Graph
+
+00:00:38.494 --> 00:00:42.473
+symmetrisch zur y-Achse, und er wird nie negativ.
+
+00:00:42.800 --> 00:00:49.066
+Drei Punkte haben alle gemeinsam: (−1|1), (0|0) und (1|1).
+
+00:00:50.000 --> 00:00:54.370
+Jetzt ungerade Hochzahlen: x³ und gestrichelt x⁵.
+
+00:00:54.700 --> 00:00:58.582
+(−1)³ = −1. Drehen wir den Graphen um 180° um
+
+00:00:58.582 --> 00:01:02.550
+den Ursprung, liegt er wieder auf sich selbst.
+
+00:01:02.867 --> 00:01:07.598
+Er ist also symmetrisch zum Ursprung. Links ist er negativ, rechts positiv.
+
+00:01:08.533 --> 00:01:12.815
+Was ändert sich, wenn die Hochzahl größer wird? Wir vergleichen zwei Stellen.
+
+00:01:13.133 --> 00:01:16.591
+Bei 0,5 wird das Ergebnis kleiner, wenn man öfter
+
+00:01:16.591 --> 00:01:19.979
+malnimmt. Nahe der 0 ist der Graph also flacher.
+
+00:01:20.300 --> 00:01:25.443
+Bei 2 wird es schnell größer: 4 und 16. Rechts von 1 ist der Graph steiler.
+
+00:01:26.367 --> 00:01:32.060
+Hochzahlen können auch negativ sein. x⁻¹ ist 1 : x.
+
+00:01:32.400 --> 00:01:35.448
+Je größer x wird, desto kleiner wird der Wert. Und
+
+00:01:35.448 --> 00:01:38.314
+je näher x an null kommt, desto größer wird er.
+
+00:01:38.633 --> 00:01:41.732
+Durch null darf man nicht teilen. Bei null gibt es also
+
+00:01:41.732 --> 00:01:44.605
+keinen Wert, und der Graph besteht aus zwei Teilen.
+
+00:01:44.933 --> 00:01:49.960
+Der Graph nähert sich den Achsen beliebig genau. Solche Geraden heißen Asymptoten.
+
+00:01:50.900 --> 00:01:55.313
+Jetzt du: Der Graph von xⁿ geht durch den Punkt P(2|32). Bestimme
+
+00:01:55.313 --> 00:01:59.182
+n und beschreibe die Symmetrie. Halte das Video dafür an.
+
+00:02:05.000 --> 00:02:12.220
+Wir setzen ein: 2ⁿ = 32. 2⁵ = 32, also n = 5.
+
+00:02:12.567 --> 00:02:16.636
+5 ist ungerade. Der Graph ist also symmetrisch zum Ursprung.
+
+00:02:17.567 --> 00:02:21.056
+Merke: Gerade Hochzahl heißt symmetrisch zur y-Achse,
+
+00:02:21.056 --> 00:02:24.283
+ungerade Hochzahl heißt symmetrisch zum Ursprung.
+
+00:02:24.600 --> 00:02:29.112
+Ist die Hochzahl negativ, fehlt der Wert bei null, und die Achsen sind Asymptoten.
+
+00:02:30.500 --> 00:02:35.591
+Jetzt bist du dran. Aufgaben dazu findest du in Blattwerk unter M10-3.1.

@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:07.033 --> 00:00:09.931
+Exponentialfunktionen: Wachsen mit einem Faktor
+
+00:00:10.900 --> 00:00:14.384
+Es gibt zwei ganz verschiedene Arten zu wachsen. Hier kommt
+
+00:00:14.384 --> 00:00:17.809
+jede Stunde dasselbe dazu: + 2. Das ist lineares Wachstum.
+
+00:00:18.133 --> 00:00:21.843
+Diese Bakterien verdoppeln sich jede Stunde. Hier wird immer mit
+
+00:00:21.843 --> 00:00:25.437
+demselben Faktor malgenommen. Das ist exponentielles Wachstum.
+
+00:00:25.767 --> 00:00:28.728
+Nach einer Stunde haben wir einmal mit zwei malgenommen,
+
+00:00:28.728 --> 00:00:31.530
+nach zwei Stunden zweimal, nach drei Stunden dreimal.
+
+00:00:31.867 --> 00:00:36.566
+Nach x Stunden sind es 3 · 2ˣ. Das x steht in der Hochzahl.
+
+00:00:37.500 --> 00:00:42.939
+Allgemein schreiben wir f(x) = c · aˣ. Was bedeuten c und a im Bild?
+
+00:00:43.267 --> 00:00:47.676
+Bei x = 0 ist 2⁰ = 1. Übrig bleibt 3. c ist also der
+
+00:00:47.676 --> 00:00:51.747
+Startwert, hier schneidet der Graph die y-Achse.
+
+00:00:52.067 --> 00:00:55.055
+Gehen wir 1 nach rechts, wird der Wert mit a
+
+00:00:55.055 --> 00:00:58.519
+malgenommen. Aus 3 wird 6. a heißt Wachstumsfaktor.
+
+00:00:58.867 --> 00:01:04.220
+Ist a > 1, steigt der Graph. Liegt a zwischen 0 und 1, fällt er.
+
+00:01:04.567 --> 00:01:07.716
+Null wird nie erreicht. Die x-Achse ist die Asymptote.
+
+00:01:08.633 --> 00:01:13.197
+Oft ist der Faktor als Prozentsatz versteckt. 5 % mehr
+
+00:01:13.197 --> 00:01:17.506
+heißt: Aus 100 % werden 105 %. Der Faktor ist 1,05.
+
+00:01:17.833 --> 00:01:23.949
+20 % weniger heißt: 80 % bleiben übrig. Der Faktor ist 0,8.
+
+00:01:24.867 --> 00:01:28.529
+Umgekehrt kannst du aus zwei Punkten den Term finden. P
+
+00:01:28.529 --> 00:01:32.125
+liegt auf der y-Achse und verrät den Startwert: c = 3.
+
+00:01:33.267 --> 00:01:37.352
+Den zweiten Punkt setzen wir ein: 3 · a² = 12.
+
+00:01:37.700 --> 00:01:43.706
+Geteilt durch 3, dann die Wurzel. a = 2, denn der Wachstumsfaktor ist immer positiv.
+
+00:01:44.033 --> 00:01:46.776
+Also heißt die Funktion f(x) = 3 · 2ˣ.
+
+00:01:47.700 --> 00:01:51.985
+Bei einer Abnahme fragt man oft: Wie lange dauert es, bis nur noch
+
+00:01:51.985 --> 00:01:56.270
+die Hälfte da ist? Hier sind es am Anfang 80 mg eines Medikaments.
+
+00:01:56.600 --> 00:02:00.767
+Nach 6 Stunden sind es 40, nach weiteren 6 Stunden 20, dann
+
+00:02:00.767 --> 00:02:04.935
+10. Die Halbwertszeit ist 6 Stunden, egal, wo wir anfangen.
+
+00:02:05.867 --> 00:02:10.623
+Jetzt du: 500 € werden jedes Jahr mit 4 % verzinst. Stelle die Funktion
+
+00:02:10.623 --> 00:02:15.112
+auf und berechne den Wert nach 10 Jahren. Halte das Video dafür an.
+
+00:02:20.933 --> 00:02:26.509
+4 % mehr, also ist der Faktor 1,04. Der Startwert ist 500.
+
+00:02:26.833 --> 00:02:32.057
+Für x setzen wir 10 ein. Nach 10 Jahren sind es ungefähr 740 €.
+
+00:02:33.000 --> 00:02:37.194
+Merke: c ist der Startwert, und a ist der Faktor für jeden Schritt.
+
+00:02:37.533 --> 00:02:41.746
+Bei einer Zunahme ist a größer als eins, bei einer Abnahme kleiner als eins.
+
+00:02:43.133 --> 00:02:48.224
+Jetzt bist du dran. Aufgaben dazu findest du in Blattwerk unter M10-3.2.
